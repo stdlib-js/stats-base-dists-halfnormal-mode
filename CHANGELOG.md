@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-19)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`b54c0e5`](https://github.com/stdlib-js/stdlib/commit/b54c0e5f8851c000f6076eb5ebf128e9be5bcacd) - **refactor:** use `constants/float64/nan` in `stats/base/dists/halfnormal/mode` [(#17655)](https://github.com/stdlib-js/stdlib/pull/17655) _(by Debojit Dey)_
 -   [`ca49ceb`](https://github.com/stdlib-js/stdlib/commit/ca49ceb1e17979e0ecb77bc50dedd14b7515b46f) - **refactor:** rename internal variable [(#13167)](https://github.com/stdlib-js/stdlib/pull/13167) _(by Philipp Burckhardt)_
 
 </details>
@@ -24,8 +25,9 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
+-   Debojit Dey
 -   Philipp Burckhardt
 
 </section>
